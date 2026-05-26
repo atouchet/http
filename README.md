@@ -1,13 +1,13 @@
 # HTTP
 
-A general purpose library of common HTTP types
+A general purpose library of common HTTP types.
 
-[![CI](https://github.com/hyperium/http/workflows/CI/badge.svg)](https://github.com/hyperium/http/actions?query=workflow%3ACI)
-[![Crates.io](https://img.shields.io/crates/v/http.svg)](https://crates.io/crates/http)
+[![CI](https://github.com/hyperium/http/actions/workflows/ci.yml/badge.svg)](https://github.com/hyperium/http/actions)
+[![crates.io](https://img.shields.io/crates/v/http.svg)](https://crates.io/crates/http)
 [![Documentation](https://docs.rs/http/badge.svg)][dox]
 
-More information about this crate can be found in the [crate
-documentation][dox].
+More information about this crate can be found in the
+[crate documentation][dox].
 
 [dox]: https://docs.rs/http
 
@@ -17,7 +17,7 @@ To use `http`, first add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-http = "1.0"
+http = "1"
 ```
 
 Next, add this to your crate:
@@ -60,20 +60,23 @@ fn main() {
 }
 ```
 
-# Supported Rust Versions
+## Supported Rust Versions
 
-This project follows the [hyper's MSRV _policy_][msrv], though it can be lower, and is currently set to `1.57`.
+This project follows the [hyper's MSRV _policy_][msrv], though it can be lower,
+and is currently set to `1.57`.
 
 [msrv]: https://hyper.rs/contrib/msrv/
 
-# License
+## License
 
-Licensed under either of
+Licensed under either of:
 
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or https://apache.org/licenses/LICENSE-2.0)
-- MIT license ([LICENSE-MIT](LICENSE-MIT) or https://opensource.org/licenses/MIT)
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or
+  https://apache.org/licenses/LICENSE-2.0)
+- MIT license ([LICENSE-MIT](LICENSE-MIT) or
+  https://opensource.org/license/mit)
 
-# Contribution
+## Contribution
 
 Unless you explicitly state otherwise, any contribution intentionally submitted
 for inclusion in the work by you, as defined in the Apache-2.0 license, shall be
